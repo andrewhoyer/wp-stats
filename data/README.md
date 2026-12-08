@@ -41,3 +41,5 @@ The overall summary of plugin review data on a weekly basis is contained in the 
 * **Plugins Submitted**. The number of new plugins submitted for review that week.
 * **Plugins Pending**. The number of plugins which have had an initial review and are awaiting feedback or changes.
 * **Notes**. Specific notes that help identify or interpret important data points.
+
+Most of the data in this summary is reported weekly on the Make WordPress blog under [plugins](https://make.wordpress.org/updates/tag/plugins/).
